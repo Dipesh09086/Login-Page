@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .f1 {
+            width: 60%;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #333;
+            letter-spacing: 1px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            width: 150px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select {
+            width: 220px;
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.6);
+        }
+
+        input[type="radio"] {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        .gender {
+            margin-left: 150px;
+        }
+
+        button {
+            padding: 10px 22px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            border: none;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .links {
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .f1 {
+                width: 90%;
+            }
+
+            label {
+                width: 100%;
+                margin-bottom: 5px;
+            }
+
+            input, select {
+                width: 100%;
+                margin-bottom: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="f1">
+        <hr>
+        <h1>FORM</h1>
+
+        <form>
+            <label>FIRST NAME</label>
+            <input type="text" placeholder="enter your first name" required><br><br>
+
+            <label>MIDDLE NAME</label>
+            <input type="text" placeholder="enter your middle name" required><br><br>
+
+            <label>LAST NAME</label>
+            <input type="text" placeholder="enter your last name" required><br><br>
+
+            <label>EMAIL ID</label>
+            <input type="email" placeholder="enter your email id" required><br><br>
+
+            <label>PASSWORD</label>
+            <input type="password" placeholder="enter your password" required><br><br>
+
+            <hr>
+
+            <label>AGE</label>
+            <input type="number" placeholder="enter your age"><br><br>
+
+            <label>AGE (WORDS)</label>
+            <input type="text" placeholder="enter age in words"><br><br>
+
+            <label>BIRTHDATE</label>
+            <input type="date"><br><br>
+
+            <label for="male">GENDER</label>
+            <span class="gender">
+                <input type="radio" name="gender" id="male"> Male
+                <input type="radio" name="gender" id="female"> Female
+            </span>
+
+            <hr>
+
+            <label>STATE</label>
+            <select>
+                <option>GUJARAT</option>
+                <option>MAHARASHTRA</option>
+                <option>RAJASTHAN</option>
+            </select><br><br>
+
+            <label>CITY</label>
+            <select>
+                <option>AHMEDABAD</option>
+                <option>SURAT</option>
+                <option>VADODARA</option>
+                <option>MUMBAI</option>
+                <option>PUNE</option>
+            </select><br><br>
+
+            <label>APPARTMENT</label>
+            <input type="text" placeholder="enter your appartment"><br><br>
+
+            <label>AREA</label>
+            <input type="text" placeholder="enter your area"><br><br>
+
+            <label>PINCODE</label>
+            <input type="number" placeholder="enter pincode"><br><br>
+
+            <label>HOBBIES</label>
+            <input type="text" placeholder="e.g: travelling">
+        </form>
+
+        <hr>
+
+        <h2>FOR MORE RESOURCES</h2>
+
+        <div class="links">
+            <a href="https://www.w3schools.com/"><button>W3SCHOOLS</button></a>
+            <br><br>
+            <a href="https://flexboxlabs.netlify.app/"><button>FLEX BOX LABS</button></a>
+            <br><br>
+            <a href="https://www.youtube.com/"><button>YOUTUBE</button></a>
+        </div>
+    </div>
+
+</body>
+</html>
